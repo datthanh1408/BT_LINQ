@@ -1,0 +1,7 @@
+C:\Users\Vo Van Thanh Dat\source\repos\LinQ P2\bin\Debug\LinQ P2.exe.config
+C:\Users\Vo Van Thanh Dat\source\repos\LinQ P2\bin\Debug\LinQ P2.exe
+C:\Users\Vo Van Thanh Dat\source\repos\LinQ P2\bin\Debug\LinQ P2.pdb
+C:\Users\Vo Van Thanh Dat\source\repos\LinQ P2\obj\Debug\LinQ P2.csproj.AssemblyReference.cache
+C:\Users\Vo Van Thanh Dat\source\repos\LinQ P2\obj\Debug\LinQ P2.csproj.CoreCompileInputs.cache
+C:\Users\Vo Van Thanh Dat\source\repos\LinQ P2\obj\Debug\LinQ P2.exe
+C:\Users\Vo Van Thanh Dat\source\repos\LinQ P2\obj\Debug\LinQ P2.pdb

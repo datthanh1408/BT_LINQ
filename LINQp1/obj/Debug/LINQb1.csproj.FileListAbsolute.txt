@@ -1,0 +1,7 @@
+C:\Users\Vo Van Thanh Dat\source\repos\LINQb1\bin\Debug\LINQb1.exe.config
+C:\Users\Vo Van Thanh Dat\source\repos\LINQb1\bin\Debug\LINQb1.exe
+C:\Users\Vo Van Thanh Dat\source\repos\LINQb1\bin\Debug\LINQb1.pdb
+C:\Users\Vo Van Thanh Dat\source\repos\LINQb1\obj\Debug\LINQb1.csproj.AssemblyReference.cache
+C:\Users\Vo Van Thanh Dat\source\repos\LINQb1\obj\Debug\LINQb1.csproj.CoreCompileInputs.cache
+C:\Users\Vo Van Thanh Dat\source\repos\LINQb1\obj\Debug\LINQb1.exe
+C:\Users\Vo Van Thanh Dat\source\repos\LINQb1\obj\Debug\LINQb1.pdb

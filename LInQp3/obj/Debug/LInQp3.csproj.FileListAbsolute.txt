@@ -1,0 +1,7 @@
+C:\Users\Vo Van Thanh Dat\source\repos\LInQp3\bin\Debug\LInQp3.exe.config
+C:\Users\Vo Van Thanh Dat\source\repos\LInQp3\bin\Debug\LInQp3.exe
+C:\Users\Vo Van Thanh Dat\source\repos\LInQp3\bin\Debug\LInQp3.pdb
+C:\Users\Vo Van Thanh Dat\source\repos\LInQp3\obj\Debug\LInQp3.csproj.AssemblyReference.cache
+C:\Users\Vo Van Thanh Dat\source\repos\LInQp3\obj\Debug\LInQp3.csproj.CoreCompileInputs.cache
+C:\Users\Vo Van Thanh Dat\source\repos\LInQp3\obj\Debug\LInQp3.exe
+C:\Users\Vo Van Thanh Dat\source\repos\LInQp3\obj\Debug\LInQp3.pdb
